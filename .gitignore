@@ -1,0 +1,9 @@
+build/
+*.o
+*.obj
+*.out
+*.exe
+test_zero_foundation
+.vscode/
+.idea/
+.DS_Store
