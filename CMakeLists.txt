@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-project(UNED_Foundation VERSION 0.3.0 LANGUAGES CXX)
+project(UNED_Foundation VERSION 0.4.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -27,6 +27,9 @@ uned_configure_target(test_dynamics_resonance)
 add_executable(test_adaptation_emergence tests/test_adaptation_emergence.cpp)
 uned_configure_target(test_adaptation_emergence)
 
+add_executable(test_decentralized_equilibrium tests/test_decentralized_equilibrium.cpp)
+uned_configure_target(test_decentralized_equilibrium)
+
 # Examples
 add_executable(wave_resonance_demo examples/wave_resonance_demo.cpp)
 uned_configure_target(wave_resonance_demo)
@@ -34,7 +37,11 @@ uned_configure_target(wave_resonance_demo)
 add_executable(adaptation_emergence_demo examples/adaptation_emergence_demo.cpp)
 uned_configure_target(adaptation_emergence_demo)
 
+add_executable(decentralized_mesh_demo examples/decentralized_mesh_demo.cpp)
+uned_configure_target(decentralized_mesh_demo)
+
 enable_testing()
 add_test(NAME 00_ZeroFoundationInvariants COMMAND test_zero_foundation)
 add_test(NAME 01_DynamicsAndResonance COMMAND test_dynamics_resonance)
 add_test(NAME 02_AdaptationAndEmergence COMMAND test_adaptation_emergence)
+add_test(NAME 03_DecentralizedEquilibrium COMMAND test_decentralized_equilibrium)
