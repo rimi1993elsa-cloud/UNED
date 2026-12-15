@@ -5,7 +5,9 @@ build/
 *.exe
 test_zero_foundation
 test_dynamics_resonance
+test_adaptation_emergence
 wave_resonance_demo
+adaptation_emergence_demo
 .vscode/
 .idea/
 .DS_Store
