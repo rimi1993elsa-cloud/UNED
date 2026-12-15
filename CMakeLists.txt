@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-project(UNED_Foundation VERSION 0.5.0 LANGUAGES CXX)
+project(UNED_Foundation VERSION 0.6.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -33,6 +33,9 @@ uned_configure_target(test_decentralized_equilibrium)
 add_executable(test_spacetime_causality tests/test_spacetime_causality.cpp)
 uned_configure_target(test_spacetime_causality)
 
+add_executable(test_matter_quantization tests/test_matter_quantization.cpp)
+uned_configure_target(test_matter_quantization)
+
 # Examples
 add_executable(wave_resonance_demo examples/wave_resonance_demo.cpp)
 uned_configure_target(wave_resonance_demo)
@@ -46,9 +49,13 @@ uned_configure_target(decentralized_mesh_demo)
 add_executable(spacetime_causality_demo examples/spacetime_causality_demo.cpp)
 uned_configure_target(spacetime_causality_demo)
 
+add_executable(matter_soliton_demo examples/matter_soliton_demo.cpp)
+uned_configure_target(matter_soliton_demo)
+
 enable_testing()
 add_test(NAME 00_ZeroFoundationInvariants COMMAND test_zero_foundation)
 add_test(NAME 01_DynamicsAndResonance COMMAND test_dynamics_resonance)
 add_test(NAME 02_AdaptationAndEmergence COMMAND test_adaptation_emergence)
 add_test(NAME 03_DecentralizedEquilibrium COMMAND test_decentralized_equilibrium)
 add_test(NAME 04_SpacetimeAndCausality COMMAND test_spacetime_causality)
+add_test(NAME 05_MatterAndQuantization COMMAND test_matter_quantization)
