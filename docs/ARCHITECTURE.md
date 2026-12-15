@@ -8,14 +8,19 @@
    - `coupling.hpp`: Verwaltet beliebige, symmetrische Verbindungsgraphen ($O(N + |E|)$) mit garantierter Symmetrie $K_{ij} = K_{ji}$.
    - `dynamics.hpp`: Operiert über Zustand und Kopplung mittels symplektischer Integration (Velocity Verlet).
    - `plasticity.hpp`: Erweitert die Dynamik um rein lokale Gewichtsadaption, homöostatische Rückführung und Emergenz-Metriken.
-   - `decentralized.hpp`: Modelliert dezentrale Phasensynchronisation, flexible Kapazitätsbeiträge, deterministische Zustands-Fingerabdrücke und Gleichgewichtsprüfung ohne zentrale Instanz.
+   - `decentralized.hpp`: Modelliert dezentrale Phasensynchronisation, flexible Kapazitätsbeiträge und deterministische Zustands-Fingerabdrücke.
+   - `spacetime_metric.hpp`: Leitet Metrik, Geodäten, Kausalitätskegel und dynamische Geometrie direkt aus der Kopplungsstruktur ab.
 4. **Verifikation vor Behauptung:** Jede neue theoretische Ebene wird erst aufgenommen, wenn ihre Invarianten durch automatisierte Tests bewiesen sind.
 
 ---
 
-## Stufenplan (Evolution des Fundaments)
+## Stufenplan (Evolution zur vereinheitlichten Theorie)
 
 - **[x] Stufe 00 — Zustand 0 (`zero_state.hpp`):** Aktives Gleichgewicht, variable Dimension $N$, Determinismus, Invarianten-Prüfung.
 - **[x] Stufe 01 — Impuls, Polarität & Resonanz (`coupling.hpp`, `dynamics.hpp`):** Symmetrische Auslenkung, beliebige Graphen-Kopplung, Velocity-Verlet-Integration, Energieerhaltung & Zeitumkehr.
 - **[x] Stufe 02 — Adaptation, lokale Plastizität & Emergenz (`plasticity.hpp`):** Lokale Resonanz-Plastizität ($K_{ij}(t)$), homöostatische Stabilisierung, Musterdifferenzierung ohne globale Steuerung.
-- **[x] Stufe 03 — Dezentrale Kopplung, Koordination & Gleichgewicht (`decentralized.hpp`):** Lokale Phasensynchronisation (Kuramoto-Dynamik), flexible Knotenkapazitäten, deterministische Zustands-Integrität, Null-Zentralisierung.
+- **[x] Stufe 03 — Dezentrale Kopplung, Koordination & Gleichgewicht (`decentralized.hpp`):** Lokale Phasensynchronisation, flexible Knotenkapazitäten, deterministische Zustands-Integrität, Null-Zentralisierung.
+- **[x] Stufe 04 — Raumzeit, Kausalität & emergente Geometrie (`spacetime_metric.hpp`):** Emergente Distanz aus Kopplung, Kausalitätskegel, endliche Ausbreitungsgeschwindigkeit und dynamische Krümmung.
+- **[ ] Stufe 05 — Materie, Teilchen & Quantisierung (geplant):** Nichtlineare Wellengleichungen, stabile lokalisierte Zustände (Solitonen) und diskrete Energieniveaus.
+- **[ ] Stufe 06 — Information, Beobachter & Kognition (geplant):** Informationsfluss, Entropie und aktive Resonanz-Antwort.
+- **[ ] Stufe 07 — Korrespondenz & Falsifizierbarkeit (geplant):** Grenzfall-Benchmarks gegen klassische physikalische Gleichungen.

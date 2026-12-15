@@ -7,9 +7,11 @@ test_zero_foundation
 test_dynamics_resonance
 test_adaptation_emergence
 test_decentralized_equilibrium
+test_spacetime_causality
 wave_resonance_demo
 adaptation_emergence_demo
 decentralized_mesh_demo
+spacetime_causality_demo
 .vscode/
 .idea/
 .DS_Store
