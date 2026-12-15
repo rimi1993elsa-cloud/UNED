@@ -1,57 +1,67 @@
-# UNED — 00 // Das Fundament: Zustand 0
+# UNED — Das offene Fundament (00 & 01)
 
-> **„0 ist nicht die Abwesenheit von allem, sondern das aktive Gleichgewicht von allem.“**
+> **„0 ist nicht die Abwesenheit von allem, sondern das aktive Gleichgewicht von allem. Jede Bewegung ist eine vorübergehende, symmetrische Auslenkung aus dieser Balance.“**
 
-**UNED** ist ein offenes, interdisziplinäres Fundament, das Philosophie, Mathematik, Naturwissenschaften, Informatik, Machine Learning und gesellschaftliche Infrastruktur auf einem einzigen, gemeinsamen Ausgangspunkt vereint: dem **Zustand 0**.
+**UNED** ist eine offene, interdisziplinäre Grundlage, die Philosophie, Mathematik, Naturwissenschaften, Informatik, Machine Learning und dezentrale Systemarchitektur auf einem einzigen, durchgehenden Prinzip vereint.
 
-Dieses Paket bildet **Stufe 00** des Projekts. Es ist bewusst so aufgebaut, dass **jeder Mensch** – unabhängig von Vorwissen oder Fachrichtung – den Kern verstehen und gleichzeitig jeder Wissenschaftler oder Entwickler die Aussagen mathematisch und per ausführbarem Code überprüfen kann.
-
----
-
-## Warum beginnen wir bei 0?
-
-In den meisten Disziplinen wird `0` als „Nichts“, „Leere“ oder „Stillstand“ missverstanden. In Wahrheit ist `0` in der Natur, in der Mathematik und in der Informatik der **neutrale Gleichgewichtszustand**:
-
-- **Alltag:** Eine perfekt ausbalancierte Waage zeigt `0` – nicht weil nichts auf ihr liegt, sondern weil sich alle Kräfte exakt ausgleichen.
-- **Mathematik:** Der variable Ursprung jedes Zustandsraums, unabhängig von Dimension oder Zahlenbasis.
-- **Physik & Chemie:** Das energetische Grundniveau und der Zustand minimaler innerer Spannung, nach dem jedes System strebt.
-- **IT & Machine Learning:** Ein sauber initialisierter, deterministischer, vorurteilsfreier Zustand ohne versteckte Verzerrung (Zero-Bias, Zero-Dependency).
-- **Gesellschaft & Netzwerke:** Null-Monopol, gleiche Ausgangsbedingungen und dezentrale Souveränität.
+Das Projekt ist so aufgebaut, dass **jeder Mensch** die Grundidee ohne Vorwissen erfassen kann – und gleichzeitig jeder Wissenschaftler oder Entwickler jede einzelne Aussage mathematisch und mit ausführbarem, plattformunabhängigem Code überprüfen kann.
 
 ---
 
-## Inhalt dieses Pakets
+## Die Architektur im Überblick
+
+### Stufe 00 — Zustand 0 (Aktives Gleichgewicht)
+Der neutrale, deterministische und vorurteilsfreie Ausgangspunkt für beliebige Dimensionen $N$ und beliebige Skalen.
+- **Prinzip:** Symmetrie, Null-Drift, Energie-Grundniveau, Zero-Bias, Zero-Dependency, Null-Monopol.
+- **Code:** `include/uned/zero_state.hpp`
+
+### Stufe 01 — Impuls, Polarität & Resonanz (Dynamik & Kopplung)
+Wie aus dem Zustand `0` Bewegung, Wellen, Information, Bindung und dezentrale Kommunikation entstehen – ohne das Gesamtgleichgewicht oder die Energieerhaltung jemals zu verletzen.
+- **Prinzip:** Symmetrische Auslenkung (`+` und `-` im Paar), flexible Nachbarschafts-Kopplung, zeitumkehrbare symplektische Integration (Velocity Verlet), lokale Peer-to-Peer-Informationsausbreitung.
+- **Code:** `include/uned/coupling.hpp`, `include/uned/dynamics.hpp`
+
+---
+
+## Struktur des Repositories
 
 | Pfad | Inhalt | Zielgruppe |
 | :--- | :--- | :--- |
-| `docs/00_ZERO_FOUNDATION_COMPLETE.md` | Vollständige Gesamtausarbeitung über alle Ebenen hinweg | Alle (Einstieg & Überblick) |
-| `docs/01_PHILOSOPHY_AND_SOCIETY.md` | Ontologie, Erkenntnistheorie, Ethik, Gesellschaft & Ökonomie | Philosophie, Sozial- & Geisteswissenschaften |
-| `docs/02_MATHEMATICS_AND_LOGIC.md` | Formale Definitionen, variable Zustandsräume, Invarianten | Mathematik & Theoretische Informatik |
-| `docs/03_NATURAL_SCIENCES.md` | Physik, Quantenmechanik, Chemie, Thermodynamik & Biologie | Naturwissenschaften |
-| `docs/04_COMPUTER_SCIENCE_AND_ML.md` | Hardware, Software-Engineering, ML/KI & Verteilte Systeme | IT, Entwickler & KI-Forschung |
-| `include/uned/zero_state.hpp` | Reiner, hardware-agnostischer C++17-Rechenkern (Zero-Dependency) | Entwickler & Systemarchitekten |
-| `tests/test_zero_foundation.cpp` | Ausführbare Verifikation aller mathematischen Invarianten | Qualitätsprüfung & Benchmarks |
+| `docs/00_ZERO_FOUNDATION_COMPLETE.md` | Gesamtausarbeitung Stufe 00 (Zustand 0) | Alle (Einstieg) |
+| `docs/01_PHILOSOPHY_AND_SOCIETY.md` | Ontologie, Ethik, Gesellschaft & Ökonomie | Geistes- & Sozialwissenschaften |
+| `docs/02_MATHEMATICS_AND_LOGIC.md` | Zustandsräume, Invarianten & Toleranzen | Mathematik & Logik |
+| `docs/03_NATURAL_SCIENCES.md` | Physik, Quantenmechanik, Chemie & Biologie | Naturwissenschaften |
+| `docs/04_COMPUTER_SCIENCE_AND_ML.md` | Hardware, Software, ML/KI & Netzwerke | IT & KI-Forschung |
+| `docs/05_DYNAMICS_AND_RESONANCE.md` | Gesamtausarbeitung Stufe 01 (Impuls, Kopplung, Resonanz) | Alle & Fachdisziplinen |
+| `docs/ARCHITECTURE.md` | Technischer Aufbau & Erweiterungs-Roadmap | Entwickler & Architekten |
+| `include/uned/zero_state.hpp` | C++17 Core: Dynamisches Zustandsfeld (Zustand 0) | Entwickler |
+| `include/uned/coupling.hpp` | C++17 Core: Flexible, symmetrische Kopplungstopologie | Entwickler |
+| `include/uned/dynamics.hpp` | C++17 Core: Symplektischer Integrator & Resonanz-Engine | Entwickler |
+| `tests/test_zero_foundation.cpp` | Verifikation der Invarianten von Stufe 00 | Qualitätssicherung |
+| `tests/test_dynamics_resonance.cpp` | Verifikation von Energieerhaltung, Balance & Zeitumkehr | Qualitätssicherung |
+| `examples/wave_resonance_demo.cpp` | Ausführbare Live-Demo: Welle aus Zustand 0 im Terminal | Alle |
 
 ---
 
-## Schnellstart (Verifikation ausführen)
+## Schnellstart (Kompilieren & Verifizieren)
 
-Der Code benötigt keinerlei externe Bibliotheken und läuft auf jeder Standard-Hardware (Linux, macOS, Windows) mit einem C++17-fähigen Compiler.
+Reines, standardkonformes **C++17** ohne externe Bibliotheken und ohne Bindung an spezielle Hardware. Läuft auf Linux, macOS und Windows.
 
-### Option A: Direkt mit CMake
+### Mit CMake
 ```bash
 cmake -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
-./build/test_zero_foundation
+ctest --test-dir build --output-on-failure
+./build/wave_resonance_demo
 ```
 
-### Option B: Direkt mit g++ / clang++
+### Direkt mit g++ oder clang++
 ```bash
-g++ -std=c++17 -O3 -Wall -Wextra -Iinclude tests/test_zero_foundation.cpp -o test_zero_foundation
-./test_zero_foundation
-```
+# Tests ausfuehren
+g++ -std=c++17 -O3 -Wall -Wextra -Wpedantic -Iinclude tests/test_zero_foundation.cpp -o test_zero
+g++ -std=c++17 -O3 -Wall -Wextra -Wpedantic -Iinclude tests/test_dynamics_resonance.cpp -o test_dynamics
+./test_zero && ./test_dynamics
 
-Erwartete Ausgabe:
-```text
-[PASS] UNED 00_ZERO_FOUNDATION: Alle Invarianten ueber alle Dimensionen und Datentypen verifiziert.
+# Interaktive Wellen-Demo starten
+g++ -std=c++17 -O3 -Wall -Wextra -Wpedantic -Iinclude examples/wave_resonance_demo.cpp -o wave_demo
+./wave_demo
 ```

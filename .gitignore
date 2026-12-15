@@ -4,6 +4,8 @@ build/
 *.out
 *.exe
 test_zero_foundation
+test_dynamics_resonance
+wave_resonance_demo
 .vscode/
 .idea/
 .DS_Store

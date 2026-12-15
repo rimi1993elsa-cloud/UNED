@@ -38,7 +38,12 @@ public:
         return std::accumulate(x_.begin(), x_.end(), static_cast<T>(0));
     }
 
-    /// Berechnet die Gesamtenergie E(x, v) = 0.5 * sum(v_i^2 + (omega_i * x_i)^2).
+    /// Berechnet die Summe der Impulse P(t) = sum(v_i).
+    T net_momentum() const noexcept {
+        return std::accumulate(v_.begin(), v_.end(), static_cast<T>(0));
+    }
+
+    /// Berechnet die lokale (ungekoppelte) Energie E_0(x, v) = 0.5 * sum(v_i^2 + (omega_i * x_i)^2).
     T total_energy() const noexcept {
         T sum = static_cast<T>(0);
         for (std::size_t i = 0; i < n_; ++i) {

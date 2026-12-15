@@ -31,28 +31,9 @@ Genau dieses Prinzip gilt überall:
 
 ---
 
-## 2. Warum diese Einheit notwendig ist
-
-Heute arbeiten Wissenschaft, Technik und Gesellschaft in getrennten Silos:
-- **Software** wird oft ohne physikalische Effizienz- oder Erhaltungsprinzipien entwickelt.
-- **Künstliche Intelligenz** wird in zentralisierten Black-Box-Systemen trainiert, deren Verzerrungen (Bias) kaum noch nachvollziehbar sind.
-- **Gesellschaftliche Systeme** erzeugen Ungleichgewichte, weil kein eingebauter Mechanismus zurück in die Balance führt.
-
-Wenn alle Ebenen auf demselben Fundament (`Zustand 0`) aufbauen, entsteht eine durchgängige Kausalkette:
-1. **Philosophie** definiert das Ziel (Gleichgewicht und Kooperation).
-2. **Mathematik** macht dieses Gleichgewicht formal beschreibbar und messbar.
-3. **Naturwissenschaften** liefern die Gesetze, nach denen stabile Systeme in der Realität funktionieren.
-4. **Informatik & ML** übersetzen diese Gesetze in deterministischen, überprüfbaren Code.
-5. **Netzwerke & Gesellschaft** machen diese Technologie für alle zugänglich – ohne zentrale Kontrolle.
-
----
-
-## 3. Weiterführende Detail-Dokumente
-
-Für die tiefgehende fachliche Ausarbeitung stehen die vier Fachdokumente bereit:
+## 2. Weiterführende Dokumente
 - **Philosophie & Gesellschaft:** `docs/01_PHILOSOPHY_AND_SOCIETY.md`
 - **Mathematik & Logik:** `docs/02_MATHEMATICS_AND_LOGIC.md`
-- **Physik, Quanten, Chemie & Biologie:** `docs/03_NATURAL_SCIENCES.md`
-- **IT, Hardware, ML & Verteilte Systeme:** `docs/04_COMPUTER_SCIENCE_AND_ML.md`
-
-Die direkte Übersetzung in ausführbaren, überprüfbaren Code befindet sich in `include/uned/zero_state.hpp` und `tests/test_zero_foundation.cpp`.
+- **Naturwissenschaften:** `docs/03_NATURAL_SCIENCES.md`
+- **IT, Software & Machine Learning:** `docs/04_COMPUTER_SCIENCE_AND_ML.md`
+- **Nächste Stufe (Dynamik & Resonanz):** `docs/05_DYNAMICS_AND_RESONANCE.md`
