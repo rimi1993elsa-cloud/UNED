@@ -10,7 +10,8 @@
    - `plasticity.hpp`: Erweitert die Dynamik um rein lokale Gewichtsadaption, homöostatische Rückführung und Emergenz-Metriken.
    - `decentralized.hpp`: Modelliert dezentrale Phasensynchronisation, flexible Kapazitätsbeiträge und deterministische Zustands-Fingerabdrücke.
    - `spacetime_metric.hpp`: Leitet Metrik, Geodäten, Kausalitätskegel und dynamische Geometrie direkt aus der Kopplungsstruktur ab.
-   - `nonlinear_solitons.hpp`: Erweitert das Feld um symmetrische Nichtlinearität (Sine-Gordon / Anharmonisch) für lokalisierte Teilchen (Solitonen), topologische Ladung und diskrete Eigenmoden.
+   - `nonlinear_solitons.hpp`: Erweitert das Feld um symmetrische Nichtlinearität (Sine-Gordon) für lokalisierte Teilchen, topologische Ladung und diskrete Eigenmoden.
+   - `observer_field.hpp`: Definiert Shannon-Entropie, Umwelt-Beobachter-Partitionen, Vorhersagefehler-Minimierung (Active Resonance) und strukturelles Gedächtnis.
 4. **Verifikation vor Behauptung:** Jede neue theoretische Ebene wird erst aufgenommen, wenn ihre Invarianten durch automatisierte Tests bewiesen sind.
 
 ---
@@ -23,5 +24,5 @@
 - **[x] Stufe 03 — Dezentrale Kopplung, Koordination & Gleichgewicht (`decentralized.hpp`):** Lokale Phasensynchronisation, flexible Knotenkapazitäten, deterministische Zustands-Integrität, Null-Zentralisierung.
 - **[x] Stufe 04 — Raumzeit, Kausalität & emergente Geometrie (`spacetime_metric.hpp`):** Emergente Distanz aus Kopplung, Kausalitätskegel, endliche Ausbreitungsgeschwindigkeit und dynamische Krümmung.
 - **[x] Stufe 05 — Materie, Teilchen & Quantisierung (`nonlinear_solitons.hpp`):** Nichtlineare Wellengleichungen, stabile lokalisierte Solitonen, ganzzahlige topologische Ladung, relativistische Energie-Skalierung und diskrete Moden-Quantisierung.
-- **[ ] Stufe 06 — Information, Beobachter & Kognition (geplant):** Informationsfluss, Entropie und aktive Resonanz-Antwort.
+- **[x] Stufe 06 — Information, Beobachter & Kognition (`observer_field.hpp`):** Shannon-Entropie, Umwelt-Beobachter-Kopplung, Minimierung von Vorhersagefehlern und strukturelles Gedächtnis.
 - **[ ] Stufe 07 — Korrespondenz & Falsifizierbarkeit (geplant):** Grenzfall-Benchmarks gegen klassische physikalische Gleichungen.
